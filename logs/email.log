@@ -1,0 +1,56 @@
+---
+timestamp: 2025-11-19T18:47:30.212010Z
+to: jega.1contact@gmail.com
+subject: Alert: total expenses 54.79 exceeds 50.0
+message-id: <0fadef18-9d08-4c87-8a54-96a9bff331fc@Jananis-Mac-mini.local>
+headers:
+From: ssram.chn@gmail.com
+To: jega.1contact@gmail.com
+Subject: Alert: total expenses 54.79 exceeds 50.0
+Message-ID: <0fadef18-9d08-4c87-8a54-96a9bff331fc@Jananis-Mac-mini.local>
+Date: Wed, 19 Nov 2025 18:47:30 +0000
+body:
+The total amount in your spreadsheet is 54.79, which exceeds the threshold of 50.0.
+sendmail_exit: 0
+---
+timestamp: 2026-01-07T01:29:20.739188Z
+to: jega.1contact@gmail.com
+subject: Alert: total expenses 54.79 exceeds 50.0
+message-id: <464bcf99-4cbe-4ab2-81ce-e4354cdc884d@Jananis-Mac-mini.local>
+headers:
+From: no-reply
+To: jega.1contact@gmail.com
+Subject: Alert: total expenses 54.79 exceeds 50.0
+Message-ID: <464bcf99-4cbe-4ab2-81ce-e4354cdc884d@Jananis-Mac-mini.local>
+Date: Wed, 07 Jan 2026 01:29:20 +0000
+body:
+The total amount in your spreadsheet is 54.79, which exceeds the threshold of 50.0.
+sendmail_exit: 0
+---
+timestamp: 2026-01-07T13:55:46.140836Z
+to: jega.itcontact@gmail.com
+subject: Alert: total expenses 54.79 exceeds 50.0
+message-id: <119f5b56-7de0-4e92-80e5-2d70d2e75ab6@Jananis-Mac-mini.local>
+headers:
+From: no-reply
+To: jega.itcontact@gmail.com
+Subject: Alert: total expenses 54.79 exceeds 50.0
+Message-ID: <119f5b56-7de0-4e92-80e5-2d70d2e75ab6@Jananis-Mac-mini.local>
+Date: Wed, 07 Jan 2026 13:55:46 +0000
+body:
+The total amount in your spreadsheet is 54.79, which exceeds the threshold of 50.0.
+sendmail_exit: 0
+---
+timestamp: 2026-01-08T03:14:33.759328Z
+to: jega.itcontact@gmail.com
+subject: Alert: total expenses 54.79 exceeds 50.0
+message-id: <60a0fc87-b1ff-4605-8446-d0e354b8b3ed@Jananis-Mac-mini.local>
+headers:
+From: no-reply
+To: jega.itcontact@gmail.com
+Subject: Alert: total expenses 54.79 exceeds 50.0
+Message-ID: <60a0fc87-b1ff-4605-8446-d0e354b8b3ed@Jananis-Mac-mini.local>
+Date: Thu, 08 Jan 2026 03:14:33 +0000
+body:
+The total amount in your spreadsheet is 54.79, which exceeds the threshold of 50.0.
+sendmail_exit: 0
